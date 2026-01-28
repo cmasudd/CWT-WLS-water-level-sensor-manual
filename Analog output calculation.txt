@@ -1,0 +1,16 @@
+Water level sensor analog output calculation
+
+Current (4-20mA) output type:
+measuring value= ((LEVEL max- LEVEL min)/(MA/max-MA/min)) *(output value-4)
+
+for example, transmitter measuring range: 0~10m
+output value is 12mA.
+measuring value= ((10-0)/ (20-4)) *(12-4) = 5m
+
+
+Voltage (0-5V/0-10V) output type:
+measuring value= ((LEVEL max- LEVEL min))/(Vmax-Vmin)) *output value
+
+for example, transmitter measuring range: 0~10m
+voltage type: 0-10V, output value is 5V.
+measuring value= ((10-0)/ (10-0)) *5 = 5m

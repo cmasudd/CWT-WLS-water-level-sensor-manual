@@ -1,0 +1,4 @@
+red is V+
+black is GND
+blue is A+
+white is B-
